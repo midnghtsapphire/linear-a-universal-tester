@@ -1,0 +1,197 @@
+{
+  "checks": [
+    {
+      "name": "original_linear_a_universal_tester.html: conventional unseen hit rate equals Python",
+      "ok": true,
+      "detail": "0.05555555555555555 vs 0.0556"
+    },
+    {
+      "name": "original_linear_a_universal_tester.html: conventional unseen bigram LL equals Python (4 dp)",
+      "ok": true,
+      "detail": "-4.3291 vs -4.3291"
+    },
+    {
+      "name": "original_linear_a_universal_tester.html: conventional unseen unique words equals Python",
+      "ok": true,
+      "detail": "18 vs 18"
+    },
+    {
+      "name": "original_linear_a_universal_tester.html: overall verdict",
+      "ok": true,
+      "detail": "FAIL C1=false C2=false C3=false pHR=0.13786 pLL=0.28771"
+    },
+    {
+      "name": "original_linear_a_universal_tester.html: no page errors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "index.html: conventional unseen hit rate equals Python",
+      "ok": true,
+      "detail": "0.05555555555555555 vs 0.0556"
+    },
+    {
+      "name": "index.html: conventional unseen bigram LL equals Python (4 dp)",
+      "ok": true,
+      "detail": "-4.3291 vs -4.3291"
+    },
+    {
+      "name": "index.html: conventional unseen unique words equals Python",
+      "ok": true,
+      "detail": "18 vs 18"
+    },
+    {
+      "name": "index.html: overall verdict",
+      "ok": true,
+      "detail": "FAIL C1=false C2=false C3=false pHR=0.13786 pLL=0.28771"
+    },
+    {
+      "name": "index.html: no page errors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "first Tab lands on skip link",
+      "ok": true,
+      "detail": "<a class=\"skip\" href=\"#main\">Skip to main content</a>"
+    },
+    {
+      "name": "Easy-Read toggles with keyboard",
+      "ok": true
+    },
+    {
+      "name": "High-contrast mode keeps white background",
+      "ok": true,
+      "detail": "rgb(255, 255, 255)"
+    },
+    {
+      "name": "Custom mapping opens",
+      "ok": true
+    },
+    {
+      "name": "every mapping input has a label",
+      "ok": true,
+      "detail": "50 inputs, 0 unlabeled"
+    },
+    {
+      "name": "pause button hidden and not tabbable while scanning is off",
+      "ok": true
+    },
+    {
+      "name": "scan moves highlight",
+      "ok": true,
+      "detail": "{\"on\":true,\"idx\":3,\"typing\":false,\"paused\":false}"
+    },
+    {
+      "name": "pause stops highlight",
+      "ok": true,
+      "detail": "idx 3 -> 3"
+    },
+    {
+      "name": "resume restarts highlight",
+      "ok": true,
+      "detail": "{\"on\":true,\"idx\":6,\"typing\":false,\"paused\":false}"
+    },
+    {
+      "name": "single switch (Space) on highlighted Run button runs the test",
+      "ok": true,
+      "detail": "Overall: FAIL (tested with the usual sign sounds)C1: better than 95% of random guesses: not metC2: both p-values below 0"
+    },
+    {
+      "name": "no page-level horizontal scroll at 320px",
+      "ok": true,
+      "detail": "{\"doc\":320,\"win\":320}"
+    },
+    {
+      "name": "no page-level horizontal scroll at 640px",
+      "ok": true,
+      "detail": "{\"doc\":640,\"win\":640}"
+    },
+    {
+      "name": "no page-level horizontal scroll at 320px in large-text mode",
+      "ok": true,
+      "detail": "{\"doc\":320,\"win\":320}"
+    },
+    {
+      "name": "targets at least 44x44 CSS px (WCAG 2.5.5)",
+      "ok": true,
+      "detail": "[]"
+    }
+  ],
+  "original_linear_a_universal_tester.html": {
+    "overall": "FAIL",
+    "sets": {
+      "Holdout, all words": {
+        "n": 22,
+        "hr": 0.045454545454545456,
+        "ll": -4.281244871305759,
+        "p95": 0.045454545454545456,
+        "pHR": 0.2127872127872128,
+        "pLL": 0.2177822177822178
+      },
+      "Holdout, unseen words": {
+        "n": 18,
+        "hr": 0.05555555555555555,
+        "ll": -4.32908331865404,
+        "p95": 0.05555555555555555,
+        "pHR": 0.13786213786213786,
+        "pLL": 0.28771228771228774
+      },
+      "Full corpus": {
+        "n": 127,
+        "hr": 0.015748031496062992,
+        "ll": -4.344560568566952,
+        "p95": 0.023622047244094488,
+        "pHR": 0.3756243756243756,
+        "pLL": 0.15884115884115885
+      }
+    }
+  },
+  "index.html": {
+    "overall": "FAIL",
+    "sets": {
+      "Holdout, all words": {
+        "n": 22,
+        "hr": 0.045454545454545456,
+        "ll": -4.281244871305759,
+        "p95": 0.045454545454545456,
+        "pHR": 0.2127872127872128,
+        "pLL": 0.2177822177822178
+      },
+      "Holdout, unseen words": {
+        "n": 18,
+        "hr": 0.05555555555555555,
+        "ll": -4.32908331865404,
+        "p95": 0.05555555555555555,
+        "pHR": 0.13786213786213786,
+        "pLL": 0.28771228771228774
+      },
+      "Full corpus": {
+        "n": 127,
+        "hr": 0.015748031496062992,
+        "ll": -4.344560568566952,
+        "p95": 0.023622047244094488,
+        "pHR": 0.3756243756243756,
+        "pLL": 0.15884115884115885
+      }
+    }
+  },
+  "tabOrder": [
+    "btnEasy",
+    "btnContrast",
+    "btnScan",
+    "btnLinear",
+    "scanSpeed",
+    "Step 1: Choose how to read the",
+    "Step 2: See the 10 test tablet",
+    "Step 3: Run the test",
+    "Step 4: Results",
+    "btnConventional",
+    "btnCustom",
+    "The 10 test tablet sides and t"
+  ],
+  "live": {
+    "polite": "",
+    "assertive": "Test finished. Overall FAIL. C1 not met. C2 not met. C3 not met."
+  }
+}

@@ -1,0 +1,27 @@
+PASS original_linear_a_universal_tester.html: conventional unseen hit rate equals Python | 0.05555555555555555 vs 0.0556
+PASS original_linear_a_universal_tester.html: conventional unseen bigram LL equals Python (4 dp) | -4.3291 vs -4.3291
+PASS original_linear_a_universal_tester.html: conventional unseen unique words equals Python | 18 vs 18
+PASS original_linear_a_universal_tester.html: overall verdict | FAIL C1=false C2=false C3=false pHR=0.13786 pLL=0.28771
+PASS original_linear_a_universal_tester.html: no page errors
+PASS index.html: conventional unseen hit rate equals Python | 0.05555555555555555 vs 0.0556
+PASS index.html: conventional unseen bigram LL equals Python (4 dp) | -4.3291 vs -4.3291
+PASS index.html: conventional unseen unique words equals Python | 18 vs 18
+PASS index.html: overall verdict | FAIL C1=false C2=false C3=false pHR=0.13786 pLL=0.28771
+PASS index.html: no page errors
+PASS first Tab lands on skip link | <a class="skip" href="#main">Skip to main content</a>
+PASS Easy-Read toggles with keyboard
+PASS High-contrast mode keeps white background | rgb(255, 255, 255)
+PASS Custom mapping opens
+PASS every mapping input has a label | 50 inputs, 0 unlabeled
+PASS pause button hidden and not tabbable while scanning is off
+PASS scan moves highlight | {"on":true,"idx":3,"typing":false,"paused":false}
+PASS pause stops highlight | idx 3 -> 3
+PASS resume restarts highlight | {"on":true,"idx":6,"typing":false,"paused":false}
+PASS single switch (Space) on highlighted Run button runs the test | Overall: FAIL (tested with the usual sign sounds)C1: better than 95% of random guesses: not metC2: both p-values below 0
+PASS no page-level horizontal scroll at 320px | {"doc":320,"win":320}
+PASS no page-level horizontal scroll at 640px | {"doc":640,"win":640}
+PASS no page-level horizontal scroll at 320px in large-text mode | {"doc":320,"win":320}
+PASS targets at least 44x44 CSS px (WCAG 2.5.5) | []
+tab order: btnEasy > btnContrast > btnScan > btnLinear > scanSpeed > Step 1: Choose how to read the > Step 2: See the 10 test tablet > Step 3: Run the test > Step 4: Results > btnConventional > btnCustom > The 10 test tablet sides and t
+live: {"polite":"","assertive":"Test finished. Overall FAIL. C1 not met. C2 not met. C3 not met."}
+original vs demo results identical: true

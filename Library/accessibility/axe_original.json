@@ -1,0 +1,112 @@
+[
+  {
+    "mode": "original default",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": 1,
+        "targets": [
+          "#resultsLinear"
+        ]
+      },
+      {
+        "id": "th-has-data-cells",
+        "impact": "serious",
+        "nodes": 1,
+        "targets": [
+          "table[aria-label=\"Results table\"]"
+        ]
+      }
+    ],
+    "passes": 43,
+    "inapplicable": 51,
+    "errors": []
+  },
+  {
+    "mode": "original default + results",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": 1,
+        "targets": [
+          "#resultsLinear"
+        ]
+      }
+    ],
+    "passes": 45,
+    "inapplicable": 49,
+    "errors": []
+  },
+  {
+    "mode": "original easy+contrast+linear",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": 2,
+        "targets": [
+          "#facesLinear",
+          "#resultsLinear"
+        ]
+      }
+    ],
+    "passes": 40,
+    "inapplicable": 54,
+    "errors": []
+  },
+  {
+    "mode": "original custom mapping open",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": 1,
+        "targets": [
+          "#resultsLinear"
+        ]
+      },
+      {
+        "id": "th-has-data-cells",
+        "impact": "serious",
+        "nodes": 1,
+        "targets": [
+          "table[aria-label=\"Results table\"]"
+        ]
+      }
+    ],
+    "passes": 43,
+    "inapplicable": 51,
+    "errors": []
+  },
+  {
+    "mode": "original scan",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": 1,
+        "targets": [
+          "#resultsLinear"
+        ]
+      },
+      {
+        "id": "th-has-data-cells",
+        "impact": "serious",
+        "nodes": 1,
+        "targets": [
+          "table[aria-label=\"Results table\"]"
+        ]
+      }
+    ],
+    "passes": 43,
+    "inapplicable": 51,
+    "errors": []
+  }
+]

@@ -1,0 +1,109 @@
+[
+  {
+    "mode": "default",
+    "violations": [],
+    "incomplete": [],
+    "passes": 49,
+    "inapplicable": 45,
+    "errors": []
+  },
+  {
+    "mode": "default + results",
+    "violations": [],
+    "incomplete": [],
+    "passes": 49,
+    "inapplicable": 45,
+    "errors": []
+  },
+  {
+    "mode": "easy",
+    "violations": [],
+    "incomplete": [],
+    "passes": 49,
+    "inapplicable": 45,
+    "errors": []
+  },
+  {
+    "mode": "contrast",
+    "violations": [],
+    "incomplete": [],
+    "passes": 49,
+    "inapplicable": 45,
+    "errors": []
+  },
+  {
+    "mode": "linear",
+    "violations": [],
+    "incomplete": [],
+    "passes": 44,
+    "inapplicable": 50,
+    "errors": []
+  },
+  {
+    "mode": "all modes",
+    "violations": [],
+    "incomplete": [],
+    "passes": 44,
+    "inapplicable": 50,
+    "errors": []
+  },
+  {
+    "mode": "custom mapping open",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 1,
+        "targets": [
+          "label[for=\"map_I\"]"
+        ]
+      }
+    ],
+    "passes": 50,
+    "inapplicable": 44,
+    "errors": []
+  },
+  {
+    "mode": "mobile 320px",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 24,
+        "targets": [
+          "th[scope=\"col\"]:nth-child(4)",
+          "abbr[title=\"percentile\"]",
+          "th[scope=\"col\"]:nth-child(5)",
+          "th[scope=\"col\"]:nth-child(5) > abbr[title=\"probability value\"]",
+          "th[scope=\"col\"]:nth-child(6)"
+        ]
+      }
+    ],
+    "passes": 50,
+    "inapplicable": 44,
+    "errors": []
+  },
+  {
+    "mode": "contrast 320px",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 29,
+        "targets": [
+          "section[aria-labelledby=\"step4\"] > .table-wrap[role=\"region\"] > table > caption",
+          "section[aria-labelledby=\"step4\"] > .table-wrap[role=\"region\"] > table > thead > tr > th[scope=\"col\"]:nth-child(3)",
+          "th[scope=\"col\"]:nth-child(4)",
+          "abbr[title=\"percentile\"]",
+          "th[scope=\"col\"]:nth-child(5)"
+        ]
+      }
+    ],
+    "passes": 50,
+    "inapplicable": 44,
+    "errors": []
+  }
+]

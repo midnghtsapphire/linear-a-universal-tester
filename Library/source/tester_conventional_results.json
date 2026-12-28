@@ -1,0 +1,178 @@
+{
+  "mapping": "conventional GORILA/Linear B readings",
+  "seed": 20261220,
+  "holdout_faces": [
+    "HT28a",
+    "HT28b",
+    "HT29",
+    "HT30",
+    "HT31",
+    "HT32",
+    "HT33",
+    "HT34",
+    "HT36",
+    "HT37"
+  ],
+  "n_word_tokens_total": 165,
+  "n_word_tokens_holdout": 31,
+  "n_word_tokens_holdout_unseen": 20,
+  "signs_without_custom_value": [],
+  "holdout_all": {
+    "n_unique_words": 22,
+    "top10k_hit_rate": 0.0455,
+    "top10k_hits": [
+      [
+        "SU-RE",
+        "sure"
+      ]
+    ],
+    "bigram_ll": -4.2812,
+    "null_hit_rate_mean": 0.011,
+    "null_hit_rate_95th_pct": 0.0455,
+    "null_bigram_ll_mean": -4.4969,
+    "p_hit_rate_vs_shuffled_null": 0.22178,
+    "p_bigram_ll_vs_shuffled_null": 0.22977,
+    "vowel_ratio": 0.5294,
+    "consonant_cluster_rate": 0.0,
+    "english_letters_absent": [
+      "b",
+      "c",
+      "f",
+      "g",
+      "h",
+      "l",
+      "q",
+      "v",
+      "x",
+      "y"
+    ]
+  },
+  "holdout_unseen": {
+    "n_unique_words": 18,
+    "top10k_hit_rate": 0.0556,
+    "top10k_hits": [
+      [
+        "SU-RE",
+        "sure"
+      ]
+    ],
+    "bigram_ll": -4.3291,
+    "null_hit_rate_mean": 0.0077,
+    "null_hit_rate_95th_pct": 0.0556,
+    "null_bigram_ll_mean": -4.4617,
+    "p_hit_rate_vs_shuffled_null": 0.13187,
+    "p_bigram_ll_vs_shuffled_null": 0.32168,
+    "vowel_ratio": 0.5347,
+    "consonant_cluster_rate": 0.0,
+    "english_letters_absent": [
+      "b",
+      "c",
+      "f",
+      "g",
+      "h",
+      "l",
+      "q",
+      "v",
+      "x",
+      "y"
+    ]
+  },
+  "full_corpus": {
+    "n_unique_words": 127,
+    "top10k_hit_rate": 0.0157,
+    "top10k_hits": [
+      [
+        "DA-RE",
+        "dare"
+      ],
+      [
+        "SU-RE",
+        "sure"
+      ]
+    ],
+    "bigram_ll": -4.3446,
+    "null_hit_rate_mean": 0.0105,
+    "null_hit_rate_95th_pct": 0.0315,
+    "null_bigram_ll_mean": -4.491,
+    "p_hit_rate_vs_shuffled_null": 0.3986,
+    "p_bigram_ll_vs_shuffled_null": 0.16284,
+    "vowel_ratio": 0.5217,
+    "consonant_cluster_rate": 0.0,
+    "english_letters_absent": [
+      "b",
+      "c",
+      "f",
+      "g",
+      "h",
+      "l",
+      "v",
+      "x",
+      "y"
+    ]
+  },
+  "english_reference": {
+    "vowel_ratio": 0.386,
+    "consonant_cluster_rate": 0.2187
+  },
+  "kuro_arithmetic_control": {
+    "kuro_rows_in_HT1_37": 8,
+    "tested": 8,
+    "exact": 4,
+    "rows": [
+      [
+        "HT 9a",
+        31,
+        29,
+        "Off by the fractions"
+      ],
+      [
+        "HT 9b",
+        24,
+        24,
+        "Balances exactly"
+      ],
+      [
+        "HT 11a",
+        10,
+        6,
+        "Text missing"
+      ],
+      [
+        "HT 11b",
+        180,
+        180,
+        "Balances exactly"
+      ],
+      [
+        "HT 13",
+        130,
+        130,
+        "Balances exactly"
+      ],
+      [
+        "HT 25b",
+        16,
+        0,
+        "Text missing"
+      ],
+      [
+        "HT 25b",
+        52,
+        52,
+        "Balances exactly"
+      ],
+      [
+        "HT 27a",
+        335,
+        322,
+        "Text missing"
+      ]
+    ]
+  },
+  "scorecard": {
+    "C1_unseen_hit_rate_above_null_95th_pct": false,
+    "C2_both_p_values_below_bonferroni_0.005": false,
+    "C3_unseen_hit_rate_at_least_positive_control_0.3497": false,
+    "overall": "FAIL"
+  }
+}
