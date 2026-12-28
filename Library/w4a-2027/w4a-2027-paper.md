@@ -42,7 +42,7 @@ A written protocol covers five participant groups (cognitive disability, blind o
 
 ## 5. Contribution
 
-The tester shows how a statistical research tool can be offered to the public without shutting anyone out. The same pattern (plain-language mode, linear Braille-friendly text, single-switch scanning with pause, large targets, white high-contrast design, offline use) can be reused for other citizen-science and reproducibility tools. Demo and source: see the software link submitted with this abstract. Paper and original tester: DOI 10.5281/zenodo.25507716 [1].
+The tester shows how a statistical research tool can be offered to the public without shutting anyone out. The same pattern (plain-language mode, linear Braille-friendly text, single-switch scanning with pause, large targets, white high-contrast design, offline use) can be reused for other citizen-science and reproducibility tools. Demo: https://midnghtsapphire.github.io/linear-a-universal-tester/ . Source: https://github.com/midnghtsapphire/linear-a-universal-tester . Paper and original tester: DOI 10.5281/zenodo.25507716 [1].
 
 ## References
 

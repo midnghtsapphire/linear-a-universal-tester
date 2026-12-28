@@ -8,3 +8,10 @@
 - **Automated results:** axe-core 4.14.1, 0 violations in 9 states; pa11y 10.0.0 WCAG2AAA, 0 errors and 0 warnings (original: 2 errors, 4 warnings); 24 of 24 scripted browser checks passed.
 - **Not done:** user testing with disabled participants and assistive technology; demo video recording; submission email.
 - **Rules followed:** append-only, no force-push, no secrets, no paid features.
+
+## 2026-12-28 (Mountain Time) — Live demo checked, abstract linked
+
+- **GitHub Pages:** enabled from `main`, root. https://midnghtsapphire.github.io/linear-a-universal-tester/ returned HTTP 200 and served a file identical to `index.html` (SHA-256 78f77cf24621837f60da34ed13bd0c34b8fb93dfdbf4161367d1c9fc1dfb4e15).
+- **Live checks:** pa11y 10.0.0 WCAG2AAA on the live URL: 0 errors, 0 warnings, 164 notices. axe-core on the identical served file: 0 violations.
+- **Abstract:** added the demo and source URLs; web links in the PDF are clickable. PDF is 2 pages, tagged, language en-US.
+- **Still open:** user testing, demo video, submission email to cc2027@w4a.info (not sent).
